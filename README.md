@@ -1,1 +1,6 @@
-9131103609:AAFjGS1RyTto5z2F-YZP8LK2mNwLH6uM9g8
+# research-love-bot
+Telegram research bot
+
+## Setup
+1. Get token from @BotFather
+2. Create .env file and add: BOT_TOKEN=your_token_here
